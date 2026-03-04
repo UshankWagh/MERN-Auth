@@ -1,0 +1,1 @@
+export const sessionTimeInSeconds = 5 * 60
